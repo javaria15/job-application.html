@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>job Application Form</title>
+</head>
+<body>
+    <h1>Job Application Form</h1>
+    <form>
+     <label for="user name"> First Name</label>
+     <input type="text" name="user name" placeholder="Enter your first name" id="user name"><br><br>
+    <label for="Last Name">Last Name</label>
+    <input type="text" name="user last name" id="user last name" placeholder="Enter your last name"><br><br>
+    <label for="Email">Enter Your Email</label>
+    <input type="Email" name="user email" placeholder="Your Email@gmail.com"><br><br>
+    <label for="Password">Password</label>
+    <input type="password" name="user password" id="user password" placeholder="enter your password" maxlength="11"><br><br>
+    <label for="Job Role">Job Role</label>
+    <select>
+        <option value="">Select job</option>
+        <option value="frontend">Frontend Developer</option>
+        <option value="Backend">Backend Developer</option>
+        <option value="full stack developer">Full Stack Developer</option>
+        <option value="Ui-Ux designer">UI-UX Designer</option>
+    </select><br><br>
+    <label for="gender">Gender</label>
+     <input type="radio" name="Gender">Male  
+            <input type="radio" name="Gender">Female
+            <input type="radio" name="Gender">Other <br><br>
+    <label for="Address">Address</label><br><br>
+    <textarea 
+        name="Address" 
+        id="Address" 
+        rows="4" 
+        cols="50" 
+        placeholder="Enter your Address"
+    ></textarea><br><br>
+    <label for="City">Select Your city</label>
+    <select>
+        <option value="">Select Your city</option>
+        <option value="Peshawar">Peshawar</option>
+        <option value="Islamabad">Islamabad</option>
+        <option value="Karachi">Karachi</option>
+        <option value="Multan">Multan</option>
+    </select><br><br>
+    <label for="pincode">Pincode</label>
+    <input type="number" name="Pin code" id="pincode" placeholder="Enter Your Pincode"><br><br>
+    <label for="date">Date</label>
+    <input type="Date" name="date" id="date" value="2026-06-06"><br><br>
+    <label for="upload">Upload Your cv</label>
+    <input type="file" name="upload" id="upload"><br><br>
+    <button type="submit">Apply Now</button>
+    </form> 
+    
+</body>
+</html>
